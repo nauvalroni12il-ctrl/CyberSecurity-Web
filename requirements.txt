@@ -1,1 +1,2 @@
-pip freeze > requirements.txt
+Flask==3.1.1
+gunicorn==23.0.0
