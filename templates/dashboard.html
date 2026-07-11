@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Dashboard Admin</h2>
+
+<table class="table table-bordered mt-4">
+
+<tr>
+
+<th>No</th>
+
+<th>Nama</th>
+
+<th>Email</th>
+
+<th>URL</th>
+
+<th>Deskripsi</th>
+
+</tr>
+
+{% for d in data %}
+
+<tr>
+
+<td>{{d.id}}</td>
+
+<td>{{d.nama}}</td>
+
+<td>{{d.email}}</td>
+
+<td>{{d.url}}</td>
+
+<td>{{d.deskripsi}}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+{% endblock %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<canvas id="myChart"></canvas>
+
+<script>
+
+new Chart(document.getElementById("myChart"),{
+
+type:"bar",
+
+data:{
+
+labels:["Laporan"],
+
+datasets:[{
+
+label:"Jumlah",
+
+data:[{{data|length}}],
+
+backgroundColor:"#0d6efd"
+
+}]
+
+}
+
+});
+
+</script>

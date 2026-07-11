@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+<h2 class="mb-4">📝 Kuis Cyber Security</h2>
+
+<form method="POST">
+
+<div class="card p-3 mb-3">
+
+<h5>1. Apa tujuan phishing?</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal0" value="Merusak monitor" required>
+<label class="form-check-label">
+Merusak monitor
+</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal0" value="Penipuan mencuri data">
+<label class="form-check-label">
+Penipuan mencuri data
+</label>
+</div>
+
+</div>
+
+<div class="card p-3 mb-3">
+
+<h5>2. Password yang paling kuat?</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal1" value="123456" required>
+<label class="form-check-label">
+123456
+</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal1" value="Gabungan huruf, angka, simbol">
+<label class="form-check-label">
+Gabungan huruf, angka, simbol
+</label>
+</div>
+
+</div>
+
+<div class="card p-3 mb-3">
+
+<h5>3. HTTPS digunakan untuk?</h5>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal2" value="Mengamankan komunikasi" required>
+<label class="form-check-label">
+Mengamankan komunikasi
+</label>
+</div>
+
+<div class="form-check">
+<input class="form-check-input" type="radio" name="soal2" value="Mempercepat internet">
+<label class="form-check-label">
+Mempercepat internet
+</label>
+</div>
+
+</div>
+
+<button type="submit" class="btn btn-success">
+Lihat Nilai
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

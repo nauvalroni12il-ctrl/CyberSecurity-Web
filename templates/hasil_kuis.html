@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="card shadow-lg">
+
+        <div class="card-header bg-primary text-white text-center">
+            <h2>🎓 Hasil Kuis CyberSafe</h2>
+        </div>
+
+        <div class="card-body text-center">
+
+            <h3>Skor Anda</h3>
+
+            <h1 class="display-3 text-primary">
+                {{ skor }}/{{ total }}
+            </h1>
+
+            {% set persen = ((skor / total) * 100)|int %}
+
+            <h4>{{ persen }}%</h4>
+
+            <div class="progress mt-4 mb-4" style="height:30px;">
+
+                <div class="progress-bar
+                    {% if persen >= 80 %}
+                        bg-success
+                    {% elif persen >= 60 %}
+                        bg-warning
+                    {% else %}
+                        bg-danger
+                    {% endif %}"
+                    role="progressbar"
+                    style="width: {{ persen }}%;">
+
+                    {{ persen }}%
+
+                </div>
+
+            </div>
+
+            {% if persen == 100 %}
+
+                <div class="alert alert-success">
+                    🏆 Luar biasa! Semua jawaban Anda benar.
+                </div>
+
+            {% elif persen >= 80 %}
+
+                <div class="alert alert-success">
+                    🎉 Sangat Bagus! Pengetahuan keamanan siber Anda sangat baik.
+                </div>
+
+            {% elif persen >= 60 %}
+
+                <div class="alert alert-warning">
+                    👍 Bagus! Tingkatkan lagi pemahaman Anda.
+                </div>
+
+            {% else %}
+
+                <div class="alert alert-danger">
+                    📚 Nilai masih rendah. Pelajari kembali materi CyberSafe.
+                </div>
+
+            {% endif %}
+
+            <div class="mt-4">
+
+                <a href="/kuis" class="btn btn-primary">
+                    🔄 Ulangi Kuis
+                </a>
+
+                <a href="/" class="btn btn-success">
+                    🏠 Kembali ke Beranda
+                </a>
+
+                <a href="/sertifikat" class="btn btn-warning">
+                    🏅 Lihat Sertifikat
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,173 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="p-5 mb-5 bg-primary text-white rounded shadow">
+    <h1 class="display-4">🛡 Selamat Datang di CyberSafe</h1>
+
+    <p class="lead">
+        Website edukasi keamanan siber untuk membantu masyarakat memahami
+        ancaman digital, melindungi data pribadi, dan meningkatkan
+        kesadaran keamanan di internet.
+    </p>
+
+    <a href="/artikel" class="btn btn-light btn-lg">
+        📚 Mulai Belajar
+    </a>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>📚</h1>
+                <h4>Artikel</h4>
+                <p>Pelajari ancaman cyber dan keamanan digital.</p>
+
+                <a href="/artikel" class="btn btn-primary w-100">
+                    Buka Artikel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>💡</h1>
+                <h4>Tips Keamanan</h4>
+                <p>Pelajari tips menjaga akun tetap aman.</p>
+
+                <a href="/tips" class="btn btn-success w-100">
+                    Buka Tips
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>🔒</h1>
+                <h4>Password Checker</h4>
+                <p>Cek apakah password Anda kuat.</p>
+
+                <a href="/checker" class="btn btn-danger w-100">
+                    Cek Password
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>🔑</h1>
+                <h4>Password Generator</h4>
+                <p>Buat password yang kuat dan aman.</p>
+
+                <a href="/generator" class="btn btn-warning w-100">
+                    Generate Password
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>🎣</h1>
+                <h4>Simulasi Phishing</h4>
+                <p>Belajar mengenali website phishing.</p>
+
+                <a href="/phishing" class="btn btn-info w-100">
+                    Mulai Simulasi
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>📝</h1>
+                <h4>Kuis</h4>
+                <p>Uji pengetahuan keamanan siber.</p>
+
+                <a href="/kuis" class="btn btn-secondary w-100">
+                    Mulai Kuis
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>📩</h1>
+                <h4>Laporan Phishing</h4>
+                <p>Laporkan website yang mencurigakan.</p>
+
+                <a href="/laporan" class="btn btn-dark w-100">
+                    Buat Laporan
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow h-100">
+            <div class="card-body text-center">
+                <h1>👨‍💼</h1>
+                <h4>Dashboard Admin</h4>
+                <p>Masuk sebagai administrator.</p>
+
+                <a href="/login" class="btn btn-primary w-100">
+                    Login Admin
+                </a>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="row text-center">
+
+    <div class="col-md-3">
+        <div class="card shadow p-3">
+            <h2>📚</h2>
+            <h3>5+</h3>
+            <p>Artikel</p>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow p-3">
+            <h2>🎣</h2>
+            <h3>1</h3>
+            <p>Simulasi</p>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow p-3">
+            <h2>📝</h2>
+            <h3>10</h3>
+            <p>Soal Kuis</p>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card shadow p-3">
+            <h2>🔐</h2>
+            <h3>100%</h3>
+            <p>Gratis</p>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Laporkan Website Phishing</h2>
+
+<form method="POST">
+
+<input
+name="nama"
+class="form-control mt-3"
+placeholder="Nama"
+required>
+
+<input
+name="email"
+type="email"
+class="form-control mt-3"
+placeholder="Email"
+required>
+
+<input
+name="url"
+class="form-control mt-3"
+placeholder="URL Website"
+required>
+
+<textarea
+name="deskripsi"
+class="form-control mt-3"
+rows="5"
+placeholder="Deskripsi"
+required></textarea>
+
+<button class="btn btn-primary mt-3">
+
+Kirim
+
+</button>
+
+</form>
+
+{% endblock %}

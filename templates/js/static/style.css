@@ -1,0 +1,130 @@
+/* ===========================
+   CYBERSAFE STYLE - DEEP BLUE
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #0a192f; /* Biru sangat gelap */
+    color: #e6edf3;     /* Teks putih keabu-abuan */
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #0d6efd, #0b5ed7) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    transition: .3s;
+}
+
+.nav-link:hover {
+    color: #64ffda !important; /* Hijau neon khas tech */
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #112240, #1d3557);
+    color: #ccd6f6;
+    border-radius: 25px;
+    padding: 90px 40px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+/* Card */
+.card {
+    border: 1px solid #233554;
+    border-radius: 20px;
+    background: #112240;
+    color: #ccd6f6;
+    overflow: hidden;
+    transition: .35s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    border-color: #0d6efd;
+}
+
+/* Button */
+.btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 600;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #0b5ed7;
+}
+
+/* Form */
+input, textarea, select {
+    border-radius: 12px !important;
+    background: #112240 !important;
+    color: white !important;
+    border: 1px solid #233554 !important;
+}
+
+input:focus, textarea:focus {
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.4) !important;
+    border-color: #0d6efd !important;
+}
+
+/* Tabel */
+thead {
+    background: #0d6efd;
+    color: white;
+}
+
+/* Footer */
+footer {
+    margin-top: 80px;
+    background: #050c18;
+    color: #8892b0;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Animasi */
+.fade-in {
+    animation: fade .8s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media(max-width:768px) {
+    .hero { padding: 60px 20px; }
+    .hero h1 { font-size: 36px; }
+}
